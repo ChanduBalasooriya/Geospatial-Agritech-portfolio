@@ -19,7 +19,7 @@ Using the aerial datasets, I processed the LiDAR point cloud in **DJI Terra** to
 Further terrain analysis was required to evaluate earthworks feasibility across proposed building footprints. While ArcGIS Pro's native Profile tool generates quick elevation graphs, it dynamically scales vertical exaggeration to the active display window—distorting true slope angles and making visual cut-and-fill checks unreliable.
 
 ![Proposed Building Cross-Section Layout](assets/fig2_cross_section_layout.png)
-*Figure 2: Planimetric layout of target cross-section lines digitized across proposed building footprints.*
+*Figure 2: 3D scene of target cross-section lines digitized across proposed building footprints.*
 
 To produce reliable engineering sections, I built a custom profiling workflow:
 
