@@ -18,7 +18,7 @@ I work at the intersection of **applied spatial engineering** (UAV LiDAR, photog
 | # | Project | Domain | Core Stack | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | **01** | [True-Scale (1:1) Post-Landslide Terrain Profiling](./01-post-landslide-profiling) | UAV LiDAR & Geotechnical GIS | DJI Terra, Pix4D, ArcGIS Pro, Excel | **Live** |
-| **02** | [3D Terrain Modeling & Cut-and-Fill Optimization for Large-Scale Dairy Infrastructure](./02-lidar-excavation-3d-modeling) |  UAV LiDAR & Geotechnical GIS | Experimental Design, SAS, R / Python | *In Progress* |
+| **02** | [3D Terrain Modeling & Cut-and-Fill Optimization for Large-Scale Dairy Infrastructure](./02-lidar-excavation-3d-modeling) |  UAV LiDAR & Geotechnical GIS | Blender, LiDAR & Photogrammetry, 3D Printing | *Live* |
 | **03** | Large-Scale Coastal Spatial Suitability & Automation | Remote Sensing & Spatial Modeling | QGIS, ArcGIS Pro (`arcpy`), Open DEM | *In Progress* |
 | **04** | Technical Drafting & Visual Systems Gallery | CAD & Scientific Communication | Microsoft Visio, Blender, Affinity | *In Progress* |
 
